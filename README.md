@@ -3,7 +3,7 @@
 
 # Hi, I'm Prathmesh Mane 👋
 
-### Full-Stack Developer | Java | JavaScript | Node.js
+### Full-Stack Developer | Java | React.js | Node.js
 
 Building practical web applications and solving problems through code.
 
@@ -20,7 +20,7 @@ Building practical web applications and solving problems through code.
 - 💻 Interested in Full-Stack Web Development.
 - 🌱 Currently learning DevOps and exploring CI/CD.
 - ☕ Practicing Java and Data Structures & Algorithms.
-- 🚀 Building applications using JavaScript, Node.js, Express.js and MySQL.
+- 🚀 Building applications using React.js, Node.js, Express.js and MySQL.
 - 🤝 Open to collaborating on Full-Stack and Open Source projects.
 
 ## 🛠️ Languages and Tools
