@@ -16,25 +16,35 @@ Building practical web applications and solving problems through code.
 
 ## 👨‍💻 About Me
 
-- ### **About Me**
-
-- 🌱 I’m currently learning **DevOps and exploring CI/CD.**
-- 💻 I build projects using **Java, JavaScript, React.js, Node.js, Express.js and MySQL.**
-- 👯 I’m looking to collaborate on **Full-Stack Development and Open Source projects.**
+- 🎓 Final-year B.Tech student in Artificial Intelligence and Machine Learning.
+- 💻 Interested in Full-Stack Web Development.
+- 🌱 Currently learning DevOps and exploring CI/CD.
+- ☕ Practicing Java and Data Structures & Algorithms.
+- 🚀 Building applications using JavaScript, Node.js, Express.js and MySQL.
+- 🤝 Open to collaborating on Full-Stack and Open Source projects.
 
 ## 🛠️ Languages and Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,nodejs,express,mysql,react,git,github,vscode&theme=dark" />
+**Languages**
+<p>
+<img src="https://skillicons.dev/icons?i=java,html,css,js" />
 </p>
 
-## 🚀 Featured Projects
+**Frontend & Backend**
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express" />
+</p>
 
-### ResumeAI
-AI-Powered Resume Analyzer and Career Assistant.
+**Database & Development Tools**
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
 
-### Attendance Management System
-Full-Stack attendance management application with role-based authentication.
+**DevOps**
+<p>
+<img src="https://skillicons.dev/icons?i=docker,jenkins" />
+</p>
+
 
 ## 📊 GitHub Statistics
 
@@ -48,10 +58,20 @@ Full-Stack attendance management application with role-based authentication.
 
 </div>
 
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prathm455&theme=tokyo-night" width="100%" />
+
+</div>
+
 ---
 
 <div align="center">
 
 ### Thanks for visiting my profile! 😊
+
+⭐ Feel free to explore my repositories and connect with me!
 
 </div>
