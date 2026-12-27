@@ -16,12 +16,11 @@ Building practical web applications and solving problems through code.
 
 ## 👨‍💻 About Me
 
-- 🎓 Final-year B.Tech student in Artificial Intelligence and Machine Learning.
-- 💻 Interested in Full-Stack Development.
-- 🌱 Learning React and improving my backend development skills.
-- ☕ Strong interest in Java and Data Structures & Algorithms.
-- 🚀 Building projects using Node.js, Express.js and MySQL.
-- 🤝 Interested in learning and collaborating.
+- ### **About Me**
+
+- 🌱 I’m currently learning **DevOps and exploring CI/CD.**
+- 💻 I build projects using **Java, JavaScript, React.js, Node.js, Express.js and MySQL.**
+- 👯 I’m looking to collaborate on **Full-Stack Development and Open Source projects.**
 
 ## 🛠️ Languages and Tools
 
