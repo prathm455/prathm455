@@ -88,19 +88,10 @@ Building practical web applications and solving problems through code.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prathm455&show_icons=true&theme=tokyonight" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prathm455&theme=tokyonight" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathm455&layout=compact&theme=tokyonight" height="165" />
-
-<img src="https://streak-stats.demolab.com/?user=prathm455&theme=tokyonight" width="70%" />
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prathm455&theme=tokyo-night" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prathm455&theme=tokyonight" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prathm455&theme=tokyonight" width="49%" />
 
 </div>
 
