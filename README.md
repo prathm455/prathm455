@@ -88,7 +88,7 @@ Building practical web applications and solving problems through code.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=prathm455&theme=dark&ring=ff8c00&fire=ff8c00&currStreakLabel=ff8c00" width="60%" />
+<img src="https://streak-stats.demolab.com?user=prathm455&theme=tokyonight&hide_border=true" width="65%" />
 
 </div>
 
