@@ -26,25 +26,63 @@ Building practical web applications and solving problems through code.
 ## 🛠️ Languages and Tools
 
 **Languages**
+
 <p>
-<img src="https://skillicons.dev/icons?i=java,html,css,js" />
+<a href="https://www.java.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=java" width="45" alt="Java"/>
+</a>
+<a href="https://www.w3schools.com/html/" target="_blank">
+<img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML"/>
+</a>
+<a href="https://www.w3schools.com/css/" target="_blank">
+<img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+<img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript"/>
+</a>
 </p>
 
 **Frontend & Backend**
+
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express" />
+<a href="https://react.dev/" target="_blank">
+<img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/>
+</a>
+<a href="https://nodejs.org/en/learn" target="_blank">
+<img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js"/>
+</a>
+<a href="https://expressjs.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=express" width="45" alt="Express.js"/>
+</a>
 </p>
 
 **Database & Development Tools**
+
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+<a href="https://dev.mysql.com/doc/" target="_blank">
+<img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/>
+</a>
+<a href="https://git-scm.com/doc" target="_blank">
+<img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/>
+</a>
+<a href="https://docs.github.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+</a>
+<a href="https://code.visualstudio.com/docs" target="_blank">
+<img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code"/>
+</a>
 </p>
 
 **DevOps**
-<p>
-<img src="https://skillicons.dev/icons?i=docker,jenkins" />
-</p>
 
+<p>
+<a href="https://docs.docker.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=docker" width="45" alt="Docker"/>
+</a>
+<a href="https://www.jenkins.io/doc/" target="_blank">
+<img src="https://skillicons.dev/icons?i=jenkins" width="45" alt="Jenkins"/>
+</a>
+</p>
 
 ## 📊 GitHub Statistics
 
