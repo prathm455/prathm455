@@ -88,10 +88,7 @@ Building practical web applications and solving problems through code.
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prathm455&theme=tokyonight" width="100%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prathm455&theme=tokyonight" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prathm455&theme=tokyonight" width="49%" />
+<img src="https://streak-stats.demolab.com?user=prathm455&theme=dark&ring=ff8c00&fire=ff8c00&currStreakLabel=ff8c00" width="60%" />
 
 </div>
 
