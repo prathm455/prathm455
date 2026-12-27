@@ -88,9 +88,9 @@ Building practical web applications and solving problems through code.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prathm455&show_icons=true&theme=tokyonight" height="160" />
+<img src="https://github-readme-stats.vercel.app/api?username=prathm455&show_icons=true&theme=tokyonight" height="165" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathm455&layout=compact&theme=tokyonight" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathm455&layout=compact&theme=tokyonight" height="165" />
 
 <img src="https://streak-stats.demolab.com/?user=prathm455&theme=tokyonight" width="70%" />
 
